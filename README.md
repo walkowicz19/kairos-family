@@ -2,7 +2,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="kairos-logo-light-dark.png" /><img src="kairos-logo-light.png" alt="Kairos winged K" width="144" height="144" /></picture>
 <h1>Kairos Model Family</h1>
 <p>Specialized AI for engineering, defensive security and decision-making.</p>
-<p><a href="https://huggingface.co/Walkowicz">Hugging Face ↗</a> &nbsp;·&nbsp; <a href="#model-catalog">Model catalog</a> &nbsp;·&nbsp; <a href="#training-approach">Training</a> &nbsp;·&nbsp; <a href="https://walkowicz19.github.io/kairos-family/">Interactive HTML catalog ↗</a></p>
+<p><a href="https://huggingface.co/Walkowicz">Hugging Face ↗</a> &nbsp;·&nbsp; <a href="#model-catalog">Model catalog</a> &nbsp;·&nbsp; <a href="#training-approach">Training</a></p>
 </div>
 <hr />
 <h2>Model Catalog</h2>
@@ -108,7 +108,7 @@ Minimal-footprint non-autoregressive inference for highly constrained environmen
 <li>Structured adapter-based fine-tuning (LoRA / QLoRA)</li>
 <li>Repeatable experimentation and practical deployment</li>
 </ul>
-<p>Workflows use Sytra Studio, Unsloth Studio, Gemini 3.8 Flash and local experiment standardization tools.</p>
+<p>Workflows use Sytra Studio, Unsloth and local experiment standardization tools.</p>
 </details>
 <details>
 <summary><strong>Hardware accessibility</strong></summary>
