@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Gemini_Generated_Image_t9eujet9eujet9eu.jpg" alt="Kairos Banner" width="100%" />
+<img src="Gemini_Generated_Image_htyoz1htyoz1htyo.jpg" alt="Kairos Banner" width="100%" />
 
 # Kairos Model Family
 
