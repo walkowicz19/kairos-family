@@ -64,8 +64,8 @@ Much of the Kairos experimentation and adapter training process is designed arou
   <tbody>
     <tr>
       <td><strong>Kairos Sophia</strong></td>
-      <td>3.0</td>
-      <td>MoE 26B</td>
+      <td>3.0 MoE</td>
+      <td>26B</td>
       <td>Frontier software engineering, advanced reasoning, and enterprise-grade complex problem solving.</td>
       <td><a href="https://huggingface.co/Walkowicz/kairos-sophia-3.0-moe-26b">Hugging Face</a></td>
     </tr>
