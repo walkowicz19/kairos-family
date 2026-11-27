@@ -2,11 +2,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="kairos-logo-light-dark.png" /><img src="kairos-logo-light.png" alt="Kairos winged K" width="144" height="144" /></picture>
 <h1>Kairos Model Family</h1>
 <p>Specialized AI for engineering, defensive security and decision-making.</p>
-<p><a href="https://huggingface.co/Walkowicz">Hugging Face ↗</a> &nbsp;·&nbsp; <a href="#model-catalog">Model catalog</a> &nbsp;·&nbsp; <a href="#training-approach">Training</a> &nbsp;·&nbsp; <a href="index.html">HTML catalog</a></p>
+<p><a href="https://huggingface.co/Walkowicz">Hugging Face ↗</a> &nbsp;·&nbsp; <a href="#model-catalog">Model catalog</a> &nbsp;·&nbsp; <a href="#training-approach">Training</a> &nbsp;·&nbsp; <a href="https://walkowicz19.github.io/kairos-family/">Interactive HTML catalog ↗</a></p>
 </div>
 <hr />
 <h2>Model Catalog</h2>
-<p>Explore model families in release order. Phronesis and PI variants are listed from largest to smallest.</p>
+<p>Explore the Kairos model families. Phronesis and PI variants are listed from largest to smallest.</p>
 
 <table width="100%">
 <tbody>
