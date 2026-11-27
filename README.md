@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Gemini_Generated_Image_htyoz1htyoz1htyo.jpg" alt="Kairos Banner" width="100%" />
+<img src="kairos-logo-light.png" alt="Kairos winged K logo" width="144" height="144" />
 
 # Kairos Model Family
 
