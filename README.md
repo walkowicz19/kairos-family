@@ -64,47 +64,25 @@ Much of the Kairos experimentation and adapter training process is designed arou
   <tbody>
     <tr>
       <td><strong>Kairos Sophia</strong></td>
-      <td>1.0</td>
-      <td>27B</td>
+      <td>3.0</td>
+      <td>MoE 26B</td>
       <td>Frontier software engineering, advanced reasoning, and enterprise-grade complex problem solving.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sophia-1.0-27B">Hugging Face</a></td>
+      <td><a href="https://huggingface.co/Walkowicz/kairos-sophia-3.0-moe-26b">Hugging Face</a></td>
     </tr>
     <tr>
       <td><strong>Kairos Sophron</strong></td>
-      <td>1.0</td>
-      <td>14B</td>
-      <td>Software engineering, architecture, maintainability, clean code, and technical problem solving.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sophron-1.0-14B">Hugging Face</a></td>
-    </tr>
-    <tr>
-      <td><strong>Kairos Sotos</strong></td>
-      <td>1.0</td>
-      <td>14B</td>
-      <td>Cybersecurity, AppSec, SOC workflows, incident response, privacy, and compliance assistance.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sotos-1.0-14B">Hugging Face</a></td>
-    </tr>
-    <tr>
-      <td><strong>Kairos Sophia</strong></td>
-      <td>2.0</td>
-      <td>9B</td>
-      <td>Efficient next-generation frontier model for software engineering, frontend, and structured problem solving under more practical hardware constraints.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sophia-2.0-9B">Hugging Face</a></td>
-    </tr>
-    <tr>
-      <td><strong>Kairos Sophron</strong></td>
-      <td>2.0</td>
-      <td>9B</td>
-      <td>Modern software engineering, coding quality, architecture refinement, and realistic development workflows.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sophron-2.0-9B">Hugging Face</a></td>
-    </tr>
-    <tr>
-      <td><strong>Kairos Sotos</strong></td>
-      <td>2.0</td>
+      <td>3.0</td>
       <td>4B</td>
-      <td>Compact cybersecurity-focused model optimized for practical security workflows with high efficiency.</td>
-      <td><a href="https://huggingface.co/Walkowicz/kairos-sotos-2.0-4B">Hugging Face</a></td>
+      <td>Software engineering, architecture, maintainability, clean code, and technical problem solving.</td>
+      <td><a href="https://huggingface.co/Walkowicz/kairos-sophron-3.0-4b">Hugging Face</a></td>
     </tr>
     <tr>
+      <td><strong>Kairos Sotos</strong></td>
+      <td>3.0</td>
+      <td>1.7B</td>
+      <td>Cybersecurity, AppSec, SOC workflows, incident response, privacy, and compliance assistance.</td>
+      <td><a href="https://huggingface.co/Walkowicz/kairos-sotos-3.0-1.7b">Hugging Face</a></td>
+    </tr>
       <td><strong>Kairos Phronesis</strong></td>
       <td>1.0</td>
       <td>4B</td>
