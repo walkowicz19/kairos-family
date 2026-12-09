@@ -43,51 +43,51 @@ Application security, SOC workflows, incident response, privacy, and compliance 
 <tr>
 <td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-phronesis-dark.png" /><img src="kairos-phronesis.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
-<strong>Kairos Phronesis Base</strong><br />
-<img src="https://img.shields.io/badge/Version-1.0-a97712?style=flat-square" alt="Version: 1.0" /> <img src="https://img.shields.io/badge/Parameters-4B-a97712?style=flat-square" alt="Parameters: 4B" /><br />
-<strong>Decision and verification</strong><br />
-Structured decisions, regulatory verification, calibrated abstention, and analytical workflows.<br />
-<a href="https://huggingface.co/Walkowicz/kairos-phronesis-base-1.0">GGUF model card ↗</a>
+<strong>Kairos Phronesis Maxi</strong><br />
+<img src="https://img.shields.io/badge/Version-2.0-a97712?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-9B-a97712?style=flat-square" alt="Parameters: 9B" /><br />
+<strong>Frontier decision and verification</strong><br />
+High-capacity System-1 structured reasoning, regulatory verification, calibrated active abstention, and bilingual decision workflows.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-maxi">GGUF model card ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-maxi-mlx">MLX model card ↗</a>
 </td>
 </tr>
 <tr>
 <td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-phronesis-dark.png" /><img src="kairos-phronesis.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
 <strong>Kairos Phronesis Mini</strong><br />
-<img src="https://img.shields.io/badge/Version-1.0-a97712?style=flat-square" alt="Version: 1.0" /> <img src="https://img.shields.io/badge/Parameters-1.5B-a97712?style=flat-square" alt="Parameters: 1.5B" /><br />
-<strong>Compact decision support</strong><br />
-Reasoning and verification for lighter deployments and resource-constrained systems.<br />
-<a href="https://huggingface.co/Walkowicz/kairos-phronesis-mini-1.0">GGUF model card ↗</a>
+<img src="https://img.shields.io/badge/Version-2.0-a97712?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-2B-a97712?style=flat-square" alt="Parameters: 2B" /><br />
+<strong>Multimodal decision support</strong><br />
+Vision-language structured reasoning, verification, and calibrated abstention for lighter deployments and resource-constrained systems.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-mini">GGUF model card ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-mini-mlx">MLX model card ↗</a>
 </td>
 </tr>
 <tr>
 <td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-phronesis-dark.png" /><img src="kairos-phronesis.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
 <strong>Kairos Phronesis Nano</strong><br />
-<img src="https://img.shields.io/badge/Version-1.0-a97712?style=flat-square" alt="Version: 1.0" /> <img src="https://img.shields.io/badge/Parameters-0.5B-a97712?style=flat-square" alt="Parameters: 0.5B" /><br />
+<img src="https://img.shields.io/badge/Version-2.0-a97712?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-0.9B-a97712?style=flat-square" alt="Parameters: 0.9B" /><br />
 <strong>Edge decision support</strong><br />
-Ultra-light structured reasoning for edge deployments and constrained environments.<br />
-<a href="https://huggingface.co/Walkowicz/kairos-phronesis-nano-1.0">GGUF model card ↗</a>
+Ultra-light structured reasoning and calibrated abstention for edge deployments and constrained environments.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-nano">GGUF model card ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Walkowicz/kairos-phronesis-2.0-nano-mlx">MLX model card ↗</a>
 </td>
 </tr>
 <tr>
-<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi.png" alt="" width="44" height="44" /></picture></td>
+<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi-cyan.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
 <strong>Kairos PI Large</strong><br />
-<img src="https://img.shields.io/badge/Version-1.0-111111?style=flat-square" alt="Version: 1.0" /> <img src="https://img.shields.io/badge/Parameters-395M-111111?style=flat-square" alt="Parameters: 395M" /><br />
-<strong>Decision engine</strong><br />
-Low-latency non-autoregressive decision inference and central disambiguation.<br />
-<a href="https://huggingface.co/Walkowicz/kairos-pi-large-1.0">Safetensors model card ↗</a>
+<img src="https://img.shields.io/badge/Version-2.0-0891b2?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-395M-0891b2?style=flat-square" alt="Parameters: 395M" /><br />
+<strong>System-2 decision engine</strong><br />
+Low-latency non-autoregressive decision inference, cross-attention choice disambiguation, and calibrated active abstention.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-pi-2.0-large">Safetensors &amp; ONNX model card ↗</a>
 </td>
 </tr>
 <tr>
-<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi.png" alt="" width="44" height="44" /></picture></td>
+<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi-cyan.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
 <strong>Kairos PI Low</strong><br />
-<img src="https://img.shields.io/badge/Version-1.0-111111?style=flat-square" alt="Version: 1.0" /> <img src="https://img.shields.io/badge/Parameters-149M-111111?style=flat-square" alt="Parameters: 149M" /><br />
+<img src="https://img.shields.io/badge/Version-2.0-0891b2?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-149M-0891b2?style=flat-square" alt="Parameters: 149M" /><br />
 <strong>Edge decision engine</strong><br />
-Minimal-footprint non-autoregressive inference for highly constrained environments.<br />
-<a href="https://huggingface.co/Walkowicz/kairos-pi-low-1.0">Safetensors model card ↗</a>
+Minimal-footprint non-autoregressive inference with active abstention for cyber-physical systems and highly constrained environments.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-pi-2.0-low">Safetensors &amp; ONNX model card ↗</a>
 </td>
 </tr>
 </tbody>
