@@ -41,6 +41,16 @@ Application security, SOC workflows, incident response, privacy, and compliance 
 </td>
 </tr>
 <tr>
+<td width="64" align="center" valign="middle"><img src="https://huggingface.co/Walkowicz/kairos-archeion-1.0-moe-13b/resolve/main/kairos-logo.png" alt="" width="44" height="44" /></td>
+<td valign="top">
+<strong>Kairos Archeion</strong><br />
+<img src="https://img.shields.io/badge/Version-1.0%20MoE-6d28d9?style=flat-square" alt="Version: 1.0 MoE" /> <img src="https://img.shields.io/badge/Parameters-13B-6d28d9?style=flat-square" alt="Parameters: 13B total" /><br />
+<strong>Small Database Model</strong><br />
+Bilingual (EN and PT-BR) database engineering for SQL, PostgreSQL, NoSQL, and vector search with pgvector.<br />
+<a href="https://huggingface.co/Walkowicz/kairos-archeion-1.0-moe-13b">GGUF model card ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Walkowicz/kairos-archeion-1.0-moe-13b-mlx">MLX model card ↗</a>
+</td>
+</tr>
+<tr>
 <td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-phronesis-dark.png" /><img src="kairos-phronesis.png" alt="" width="44" height="44" /></picture></td>
 <td valign="top">
 <strong>Kairos Phronesis Maxi</strong><br />
@@ -71,20 +81,20 @@ Ultra-light structured reasoning and calibrated abstention for edge deployments 
 </td>
 </tr>
 <tr>
-<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi-cyan.png" alt="" width="44" height="44" /></picture></td>
+<td width="64" align="center" valign="middle"><img src="https://huggingface.co/Walkowicz/kairos-pi-2.0-low/resolve/main/kairos-logo.png" alt="" width="44" height="44" /></td>
 <td valign="top">
 <strong>Kairos PI Large</strong><br />
-<img src="https://img.shields.io/badge/Version-2.0-0891b2?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-395M-0891b2?style=flat-square" alt="Parameters: 395M" /><br />
+<img src="https://img.shields.io/badge/Version-2.0-0f766e?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-392M-0f766e?style=flat-square" alt="Parameters: 392M" /><br />
 <strong>System-2 decision engine</strong><br />
 Low-latency non-autoregressive decision inference, cross-attention choice disambiguation, and calibrated active abstention.<br />
 <a href="https://huggingface.co/Walkowicz/kairos-pi-2.0-large">Safetensors &amp; ONNX model card ↗</a>
 </td>
 </tr>
 <tr>
-<td width="64" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="kairos-pi-dark.png" /><img src="kairos-pi-cyan.png" alt="" width="44" height="44" /></picture></td>
+<td width="64" align="center" valign="middle"><img src="https://huggingface.co/Walkowicz/kairos-pi-2.0-low/resolve/main/kairos-logo.png" alt="" width="44" height="44" /></td>
 <td valign="top">
 <strong>Kairos PI Low</strong><br />
-<img src="https://img.shields.io/badge/Version-2.0-0891b2?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-149M-0891b2?style=flat-square" alt="Parameters: 149M" /><br />
+<img src="https://img.shields.io/badge/Version-2.0-0f766e?style=flat-square" alt="Version: 2.0" /> <img src="https://img.shields.io/badge/Parameters-153M-0f766e?style=flat-square" alt="Parameters: 153M" /><br />
 <strong>Edge decision engine</strong><br />
 Minimal-footprint non-autoregressive inference with active abstention for cyber-physical systems and highly constrained environments.<br />
 <a href="https://huggingface.co/Walkowicz/kairos-pi-2.0-low">Safetensors &amp; ONNX model card ↗</a>
@@ -95,7 +105,7 @@ Minimal-footprint non-autoregressive inference with active abstention for cyber-
 
 <hr />
 <h2>Overview</h2>
-<p>Kairos specializes in software engineering, modernization, defensive cybersecurity, structured decisions and lightweight inference through curated domain-specific training data.</p>
+<p>Kairos specializes in software engineering, modernization, defensive cybersecurity, database engineering, structured decisions and lightweight inference through curated domain-specific training data.</p>
 <details>
 <summary><strong>Core philosophy</strong></summary>
 <p>Domain specialization, curated data, practical deployment, efficient fine-tuning and accessible experimentation.</p>
